@@ -27,6 +27,8 @@ final class Guard
         'account.*Takeout*',
         'account.sendChangePhoneCode',
         'account.changePhone',
+        'account.*SimBind*',
+        'account.reportSimState',
         'account.sendConfirmPhoneCode',
         'account.confirmPhone',
         'account.sendVerifyEmailCode',
